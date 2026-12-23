@@ -4,8 +4,7 @@ Predictive Credit Card Fraud Detection and Behavioural Risk Segmentation using P
 
 ### Notebook 01: Data Preparation
 
-**File:** `notebooks/01_data_preparation.ipynb`
-
+[Open Notebook 01 – Data Preparation](notebooks/01_data_preparation.ipynb)
 **Work completed:**
 - Loaded and audited the credit card transaction dataset.
 - Checked missing values and duplicate records.
